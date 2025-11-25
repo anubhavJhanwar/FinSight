@@ -32,8 +32,8 @@ FinSight is a comprehensive stock market analysis platform that combines multipl
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/finsight.git
-cd finsight
+git clone https://github.com/anubhavJhanwar/FinSight.git
+cd FinSight
 
 # Create virtual environment (recommended)
 python -m venv .venv
