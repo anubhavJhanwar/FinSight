@@ -1,0 +1,78 @@
+/* Modern Dark Theme Styling */
+.main {
+    background-color: #0a0e27;
+}
+
+.stApp {
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+}
+
+/* Card styling */
+.metric-card {
+    background: linear-gradient(135deg, #1e2139 0%, #252a47 100%);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #2d3250;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Stock selector cards */
+.stock-card {
+    background: linear-gradient(135deg, #1e2139 0%, #252a47 100%);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #2d3250;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.stock-card:hover {
+    border-color: #00d9ff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 217, 255, 0.2);
+}
+
+.stock-card-selected {
+    border-color: #00d9ff;
+    background: linear-gradient(135deg, #1a4d5c 0%, #2d3250 100%);
+}
+
+/* Prediction cards */
+.prediction-card {
+    background: linear-gradient(135deg, #1e2139 0%, #252a47 100%);
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 4px solid #00d9ff;
+}
+
+/* Signal badges */
+.signal-buy {
+    background-color: #66ffaa;
+    color: #0a0e27;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.signal-sell {
+    background-color: #ff4444;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.signal-hold {
+    background-color: #ffaa00;
+    color: #0a0e27;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Confidence bar */
+.confidence-bar {
+    height: 8px;
+    background: linear-gradient(90deg, #66ffaa 0%, #00d9ff 100%);
+    border-radius: 4px;
+}
