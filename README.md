@@ -84,17 +84,6 @@ plotly>=5.0.0
 4. **Compare** - Enable comparison mode for side-by-side analysis
 5. **Train Models** - Batch train models for entire watchlist
 
-## 📸 Screenshots
-
-<div align="center">
-
-### Main Dashboard
-![Dashboard](images/candlestick_chart.png)
-
-### Model Comparison
-![Models](images/model_comparison.png)
-
-### Volume Analysis
 ![Volume](images/volume_trends.png)
 
 </div>
